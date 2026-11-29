@@ -16,3 +16,4 @@ print("Ideal transfer time (seconds):", transfer_seconds)
 print("Ideal transfer time (minutes):", transfer_minutes)
 
 print("Storage estimation complete.")
+print("1 GB = 1024 MB")
